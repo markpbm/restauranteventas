@@ -1,0 +1,10 @@
+101;Carlos;Pollo a la brasa;35.50
+102;Ana;Ceviche;28.00
+103;Luis;Lomo saltado;22.50
+104;Carlos;Gaseosa;6.00
+105;Maria;Arroz chaufa;18.00
+106;Ana;Postre;9.50
+107;Pedro;Tallarin saltado;20.00
+108;Lucia;Inca Kola;7.00
+109;Carlos;Anticuchos;15.00
+110;Maria;Mazamorra;8.50

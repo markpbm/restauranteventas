@@ -1,0 +1,6 @@
+Carlos;0,3,8
+Ana;1,5
+Luis;2
+Maria;4,9
+Pedro;6
+Lucia;7
